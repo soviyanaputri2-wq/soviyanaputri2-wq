@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+/* Background Floral - Menggunakan warna dasar putih/pink muda */
+.background-floral {
+    background-color: #fff0f5; 
+    background-image: url('https://www.transparenttextures.com/patterns/floral-paper.png'); /* Pattern bunga halus */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    z-index: 2;
+}
+
+/* Foto Profil Bulat dengan Efek Border */
+.profile-frame {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 8px solid #b34a6a; /* Warna pink tua sesuai gambar */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Kotak Kutipan */
+.quote-container {
+    position: relative;
+}
+
+.quote-box {
+    background-color: #fce4ec; /* Pink sangat muda */
+    border: 6px solid #b34a6a; /* Border pink tua */
+    border-radius: 40px;
+    padding: 40px 60px;
+    max-width: 600px;
+    text-align: center;
+    position: relative;
+}
+
+.quote-box p {
+    color: #b34a6a;
+    font-size: 1.8rem;
+    line-height: 1.4;
+    font-weight: 700;
+    text-shadow: 1px 1px 0px white;
+}
+
+/* Ornamen Kelinci di Pojok */
+.bunny-icon {
+    position: absolute;
+    bottom: -30px;
+    right: -40px;
+    width: 120px;
+    z-index: 3;
+}
+
+/* Efek bunga bertebaran (Opsional untuk kemiripan 100%) */
+.background-floral::before {
+    content: "🌸";
+    position: absolute;
+    top: 10%; left: 5%; font-size: 50px; opacity: 0.3;
+}
+.background-floral::after {
+    content: "🌸";
+    position: absolute;
+    bottom: 10%; right: 5%; font-size: 50px; opacity: 0.3;
+}
